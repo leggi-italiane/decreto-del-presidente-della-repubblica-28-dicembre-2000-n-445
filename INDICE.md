@@ -19,7 +19,7 @@
 - [Art. 12.](art-012.md)
 - [Art. 13. · (R) Libri e scritture](art-013.md)
 - [SEZIONE III · TRASMISSIONE DI DOCUMENTI](altro/chp_IV.md)
-- [Art. 14. · (R) Trasmissione del documento informatico](art-014.md)
+- [Art. 14.](art-014.md)
 - [Art. 15.](art-015.md)
 - [Art. 15-bis.](art-015-bis.md)
 - [Art. 16.](art-016.md)
