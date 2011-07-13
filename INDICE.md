@@ -41,6 +41,7 @@
 - [Art. 42. · (R) Certificati di abilitazione](art-042.md)
 - [SEZIONE III · ACQUISIZIONE DIRETTA DI DOCUMENTI](altro/chp_XII.md)
 - [Art. 43. · (L-R) Accertamenti d'Ufficio](art-043.md)
+- [Art. 43-bis. · (Certificazione e documentazione d'impresa).](art-043-bis.md)
 - [Art. 44. · (R) Acquisizione di estratti degli atti dello stato civile](art-044.md)
 - [SEZIONE IV · ESIBIZIONE DI DOCUMENTO](altro/chp_XIII.md)
 - [Art. 45. · (L-R) Documentazione mediante esibizione](art-045.md)
