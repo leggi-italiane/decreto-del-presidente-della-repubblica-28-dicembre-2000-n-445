@@ -36,7 +36,7 @@
 - [Art. 38. · (L-R) Modalita' di invio e sottoscrizione delle istanze](art-038.md)
 - [Art. 39. · (L) Domande per la partecipazione a concorsi pubblici](art-039.md)
 - [SEZIONE II · CERTIFICATI](altro/chp_XI.md)
-- [Art. 40.](art-040.md)
+- [Art. 40. · (L) Certificati](art-040.md)
 - [Art. 41. · (L) Validita' dei certificati](art-041.md)
 - [Art. 42. · (R) Certificati di abilitazione](art-042.md)
 - [SEZIONE III · ACQUISIZIONE DIRETTA DI DOCUMENTI](altro/chp_XII.md)
